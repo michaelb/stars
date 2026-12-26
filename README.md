@@ -56,16 +56,16 @@ Total starred repositories: `451`
 
   - [ading2210/linuxpdf](https://github.com/ading2210/linuxpdf) - Linux running inside a PDF file via a RISC-V emulator \[*GNU GPLv3*\] (⭐️5254)
   - [endrazine/wcc](https://github.com/endrazine/wcc) - The Witchcraft Compiler Collection (⭐️2023)
-  - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device \[*Apache License 2.0*\] (⭐️159104)
-  - [htop-dev/htop](https://github.com/htop-dev/htop) - htop - an interactive process viewer \[*GNU GPLv2*\] (⭐️8528)
-  - [IO500/io500](https://github.com/IO500/io500) - IO500 Storage Benchmark source code \[*MIT License*\] (⭐️143)
-  - [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. \[*Apache License 2.0*\] (⭐️57629)
-  - [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) - NVIDIA Linux open GPU kernel module source (⭐️17774)
+  - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device \[*Apache License 2.0*\] (⭐️159219)
+  - [htop-dev/htop](https://github.com/htop-dev/htop) - htop - an interactive process viewer \[*GNU GPLv2*\] (⭐️8530)
+  - [IO500/io500](https://github.com/IO500/io500) - IO500 Storage Benchmark source code \[*MIT License*\] (⭐️144)
+  - [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. \[*Apache License 2.0*\] (⭐️57696)
+  - [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules) - NVIDIA Linux open GPU kernel module source (⭐️17781)
   - [ocerman/zenmonitor](https://github.com/ocerman/zenmonitor) - Zen monitor is monitoring software for AMD Zen-based CPUs. \[*MIT License*\] (⭐️264)
   - [otatebe/chfs](https://github.com/otatebe/chfs) - CHFS parallel and distributed caching file system for node-local storage (⭐️84)
   - [rockowitz/ddcutil](https://github.com/rockowitz/ddcutil) - Control monitor settings using DDC/CI and USB \[*GNU GPLv2*\] (⭐️1444)
   - [slippedandmissed/XLSL](https://github.com/slippedandmissed/XLSL) - A rendering engine for Microsoft Excel (⭐️49)
-  - [torvalds/linux](https://github.com/torvalds/linux) - Linux kernel source tree (⭐️257798)
+  - [torvalds/linux](https://github.com/torvalds/linux) - Linux kernel source tree (⭐️257904)
   - [tuxedocomputers/tuxedo-keyboard](https://github.com/tuxedocomputers/tuxedo-keyboard) - This repository will no longer get any updates as the code here is now part of tuxedo-drivers https://gitlab.com/tuxedocomputers/development/packages/tuxedo-drivers. \[*GNU GPLv3*\] (⭐️298) *Archived!*
   - [vanhoefm/fragattacks](https://github.com/vanhoefm/fragattacks) -  (⭐️1337)
   - [woltapp/blurhash](https://github.com/woltapp/blurhash) - A very compact representation of a placeholder for an image. \[*MIT License*\] (⭐️17095)
@@ -73,26 +73,26 @@ Total starred repositories: `451`
 ## C#
 
   - [bransoned/octo-fiestarr](https://github.com/bransoned/octo-fiestarr) - A Subsonic API proxy server that focuses on integrating SquidWTF as an external music source for Navidrome. \[*GNU GPLv3*\] (⭐️139)
-  - [duplicati/duplicati](https://github.com/duplicati/duplicati) - Store securely encrypted backups in the cloud! (⭐️15370)
-  - [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) - The Free Software Media System - Server Backend & API \[*GNU GPLv2*\] (⭐️60898)
-  - [Lidarr/Lidarr](https://github.com/Lidarr/Lidarr) - Looks and smells like Sonarr but made for music. \[*GNU GPLv3*\] (⭐️5916)
-  - [Radarr/Radarr](https://github.com/Radarr/Radarr) - Movie organizer/manager for usenet and torrent users. \[*GNU GPLv3*\] (⭐️15064)
+  - [duplicati/duplicati](https://github.com/duplicati/duplicati) - Store securely encrypted backups in the cloud! (⭐️15371)
+  - [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) - The Free Software Media System - Server Backend & API \[*GNU GPLv2*\] (⭐️60933)
+  - [Lidarr/Lidarr](https://github.com/Lidarr/Lidarr) - Looks and smells like Sonarr but made for music. \[*GNU GPLv3*\] (⭐️5918)
+  - [Radarr/Radarr](https://github.com/Radarr/Radarr) - Movie organizer/manager for usenet and torrent users. \[*GNU GPLv3*\] (⭐️15074)
   - [RonSijm/ButtFish](https://github.com/RonSijm/ButtFish) - Effortlessly transmitting Morse Code of chess moves to your butthole 💝 (⭐️1516)
-  - [V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta) - A Subsonic API proxy server that transparently integrates multiple music streaming providers as sources. \[*GNU GPLv3*\] (⭐️1012)
+  - [V1ck3s/octo-fiesta](https://github.com/V1ck3s/octo-fiesta) - A Subsonic API proxy server that transparently integrates multiple music streaming providers as sources. \[*GNU GPLv3*\] (⭐️1014)
 
 ## C++
 
-  - [dogecoin/dogecoin](https://github.com/dogecoin/dogecoin) - very currency \[*MIT License*\] (⭐️15152)
+  - [dogecoin/dogecoin](https://github.com/dogecoin/dogecoin) - very currency \[*MIT License*\] (⭐️15153)
   - [johnBuffer/NoCol](https://github.com/johnBuffer/NoCol) - Trajectories finder \[*MIT License*\] (⭐️1389)
   - [JoseExposito/touchegg](https://github.com/JoseExposito/touchegg) - Linux multi-touch gesture recognizer \[*GNU GPLv3*\] (⭐️4151)
   - [Librum-Reader/Librum](https://github.com/Librum-Reader/Librum) - The Librum client application \[*GNU GPLv3*\] (⭐️5323)
-  - [microsoft/AirSim](https://github.com/microsoft/AirSim) - Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research (⭐️18708)
-  - [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) - qBittorrent BitTorrent client (⭐️43040)
+  - [microsoft/AirSim](https://github.com/microsoft/AirSim) - Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research (⭐️18711)
+  - [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) - qBittorrent BitTorrent client (⭐️43101)
   - [rohit-px2/nvui](https://github.com/rohit-px2/nvui) - A modern frontend for Neovim. \[*MIT License*\] (⭐️1736)
-  - [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) - An Open Source Machine Learning Framework for Everyone \[*Apache License 2.0*\] (⭐️200274)
-  - [ValveSoftware/Proton](https://github.com/ValveSoftware/Proton) - Compatibility tool for Steam Play based on Wine and additional components (⭐️33584)
+  - [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) - An Open Source Machine Learning Framework for Everyone \[*Apache License 2.0*\] (⭐️200301)
+  - [ValveSoftware/Proton](https://github.com/ValveSoftware/Proton) - Compatibility tool for Steam Play based on Wine and additional components (⭐️33590)
   - [werman/noise-suppression-for-voice](https://github.com/werman/noise-suppression-for-voice) - Noise suppression plugin based on Xiph's RNNoise \[*GNU GPLv3*\] (⭐️7052)
-  - [zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne) - A Smart Ethernet Switch for Earth (⭐️17359)
+  - [zerotier/ZeroTierOne](https://github.com/zerotier/ZeroTierOne) - A Smart Ethernet Switch for Earth (⭐️17361)
 
 ## CMake
 
@@ -118,39 +118,39 @@ Total starred repositories: `451`
 ## Dart
 
   - [fzyzcjy/flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rust_bridge) - Flutter/Dart <-> Rust binding generator, feature-rich, but seamless and simple. \[*MIT License*\] (⭐️5517)
-  - [gokadzev/Musify](https://github.com/gokadzev/Musify) - Unlock the full potential of music: Stream effortlessly with one app! \[*GNU GPLv3*\] (⭐️4613)
+  - [gokadzev/Musify](https://github.com/gokadzev/Musify) - Unlock the full potential of music: Stream effortlessly with one app! \[*GNU GPLv3*\] (⭐️4616)
 
 ## Dockerfile
 
-  - [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) - The best way to write secure and reliable applications. Write nothing; deploy nowhere. \[*Apache License 2.0*\] (⭐️66313)
+  - [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) - The best way to write secure and reliable applications. Write nothing; deploy nowhere. \[*Apache License 2.0*\] (⭐️66310)
 
 ## Fennel
 
   - [alexaandru/nvim-lspupdate](https://github.com/alexaandru/nvim-lspupdate) - Updates installed LSP servers, automatically \[*MIT License*\] (⭐️89) *Archived!*
-  - [Olical/conjure](https://github.com/Olical/conjure) - Interactive evaluation for Neovim (Clojure, Fennel, Scheme, Python, JavaScript, PHP, R, Lua, Rust and more!) \[*The Unlicense*\] (⭐️2168)
+  - [Olical/conjure](https://github.com/Olical/conjure) - Interactive evaluation for Neovim (Clojure, Fennel, Scheme, Python, JavaScript, PHP, R, Lua, Rust and more!) \[*The Unlicense*\] (⭐️2169)
 
 ## Go
 
   - [akiyosi/goneovim](https://github.com/akiyosi/goneovim) - A GUI frontend for neovim. \[*MIT License*\] (⭐️2628)
-  - [cooperspencer/gickup](https://github.com/cooperspencer/gickup) -  \[*Apache License 2.0*\] (⭐️1548)
+  - [cooperspencer/gickup](https://github.com/cooperspencer/gickup) -  \[*Apache License 2.0*\] (⭐️1551)
   - [ikkebr/GoBozoCrack](https://github.com/ikkebr/GoBozoCrack) - GoBozoCrack is a depressingly effective and fast MD5 password hash cracker with almost zero CPU/GPU load. \[*MIT License*\] (⭐️3)
   - [knadh/dns.toys](https://github.com/knadh/dns.toys) - A DNS server that offers useful utilities and services over the DNS protocol. Weather, world time, unit conversion etc. \[*MIT License*\] (⭐️2837)
-  - [liamg/traitor](https://github.com/liamg/traitor) - :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock \[*MIT License*\] (⭐️7268)
+  - [liamg/traitor](https://github.com/liamg/traitor) - :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock \[*MIT License*\] (⭐️7269)
   - [manojkarthick/github-upload-asset](https://github.com/manojkarthick/github-upload-asset) - CLI tool to upload an asset to the given GitHub release \[*MIT License*\] (⭐️8) *Archived!*
-  - [nektos/act](https://github.com/nektos/act) - Run your GitHub Actions locally 🚀 \[*MIT License*\] (⭐️73006)
-  - [netbirdio/netbird](https://github.com/netbirdio/netbird) - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard® (⭐️32075)
-  - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations \[*GNU GPLv3*\] (⭐️82030)
+  - [nektos/act](https://github.com/nektos/act) - Run your GitHub Actions locally 🚀 \[*MIT License*\] (⭐️73005)
+  - [netbirdio/netbird](https://github.com/netbirdio/netbird) - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard® (⭐️32107)
+  - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations \[*GNU GPLv3*\] (⭐️82041)
   - [noisetorch/NoiseTorch](https://github.com/noisetorch/NoiseTorch) - Real-time microphone noise suppression on Linux. (⭐️10365)
-  - [photoprism/photoprism](https://github.com/photoprism/photoprism) - AI-Powered Photos App 🌈💎✨ (⭐️40567)
+  - [photoprism/photoprism](https://github.com/photoprism/photoprism) - AI-Powered Photos App 🌈💎✨ (⭐️40573)
   - [prasmussen/glot-code-runner](https://github.com/prasmussen/glot-code-runner) - Code runner \[*MIT License*\] (⭐️115) *Archived!*
   - [rverst/stargazer](https://github.com/rverst/stargazer) - Stargazer creates a sorted list of your stared GitHub repositories - your personal awesome-list. \[*MIT License*\] (⭐️70)
   - [rylio/ytdl](https://github.com/rylio/ytdl) - YouTube download library and CLI written in Go \[*MIT License*\] (⭐️830) *Archived!*
-  - [sosedoff/pgweb](https://github.com/sosedoff/pgweb) - Cross-platform client for PostgreSQL databases \[*MIT License*\] (⭐️9573)
-  - [syncthing/syncthing](https://github.com/syncthing/syncthing) - Open Source Continuous File Synchronization \[*Mozilla Public License 2.0*\] (⭐️92110)
+  - [sosedoff/pgweb](https://github.com/sosedoff/pgweb) - Cross-platform client for PostgreSQL databases \[*MIT License*\] (⭐️9574)
+  - [syncthing/syncthing](https://github.com/syncthing/syncthing) - Open Source Continuous File Synchronization \[*Mozilla Public License 2.0*\] (⭐️92145)
 
 ## HTML
 
-  - [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) - ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial) \[*MIT License*\] (⭐️6130)
+  - [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) - ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial) \[*MIT License*\] (⭐️6132)
   - [ms-jpq/ms-jpq.github.io](https://github.com/ms-jpq/ms-jpq.github.io) - https://ms-jpq.github.io (⭐️3)
   - [tailwindtoolbox/Ghostwind](https://github.com/tailwindtoolbox/Ghostwind) - Tailwind CSS Starter Template - Ghostwind (Ghost Casper theme in Tailwind CSS) \[*MIT License*\] (⭐️242)
   - [thedevdojo/tails-components](https://github.com/thedevdojo/tails-components) - The Tails Open Source Components are a (no-config) copy'n paste free collection of hand-crafted templates and components built in TailwindCSS. \[*MIT License*\] (⭐️806)
@@ -158,29 +158,29 @@ Total starred repositories: `451`
 
 ## Janet
 
-  - [nvim-treesitter/nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context) - Show code context \[*MIT License*\] (⭐️3251)
+  - [nvim-treesitter/nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context) - Show code context \[*MIT License*\] (⭐️3252)
 
 ## Java
 
-  - [eddyizm/tempus](https://github.com/eddyizm/tempus) - An open source and lightweight music client for Subsonic, designed and built natively for Android. \[*GNU GPLv3*\] (⭐️1508)
+  - [eddyizm/tempus](https://github.com/eddyizm/tempus) - An open source and lightweight music client for Subsonic, designed and built natively for Android. \[*GNU GPLv3*\] (⭐️1510)
   - [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) - FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes. (⭐️23970)
-  - [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) - Style and Grammar Checker for 25+ Languages \[*GNU LGPLv2.1*\] (⭐️15404)
+  - [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) - Style and Grammar Checker for 25+ Languages \[*GNU LGPLv2.1*\] (⭐️15408)
   - [scijava/scijava-jupyter-kernel](https://github.com/scijava/scijava-jupyter-kernel) - [RETIRED] Try IJava or BeakerX \[*Apache License 2.0*\] (⭐️178) *Archived!*
   - [TheElectronWill/night-config](https://github.com/TheElectronWill/night-config) - Powerful java configuration library for toml, yaml, hocon, json and in-memory configurations. Serialization/deserialization framework. \[*GNU LGPLv3*\] (⭐️293)
 
 ## JavaScript
 
   - [actualbudget/actual-server](https://github.com/actualbudget/actual-server) - Actual's server \[*MIT License*\] (⭐️3352) *Archived!*
-  - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai (⭐️70147)
+  - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai (⭐️70212)
   - [cavi-au/Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) - Browser extension that automatically fills out cookie popups based on your preferences (⭐️4379)
   - [DustinBrett/daedalOS](https://github.com/DustinBrett/daedalOS) - Desktop environment in the browser \[*MIT License*\] (⭐️13139)
-  - [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) - An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image. (⭐️10491)
-  - [gethomepage/homepage](https://github.com/gethomepage/homepage) - A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. \[*GNU GPLv3*\] (⭐️34220)
+  - [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) - An easy 1-click way to create beautiful artwork on your PC using AI, with no tech knowledge. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image. (⭐️10492)
+  - [gethomepage/homepage](https://github.com/gethomepage/homepage) - A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. \[*GNU GPLv3*\] (⭐️34239)
   - [hashirshoaeb/home](https://github.com/hashirshoaeb/home) - The personal website/portfolio template by Hashir Shoaib. Built using React and Bootstrap. \[*GNU LGPLv3*\] (⭐️1483)
-  - [hotheadhacker/no-as-a-service](https://github.com/hotheadhacker/no-as-a-service) - No-as-a-Service (NaaS) is a simple API that returns a random rejection reason. Use it when you need a realistic excuse, a fun “no,” or want to simulate being turned down in style. \[*MIT License*\] (⭐️8045)
+  - [hotheadhacker/no-as-a-service](https://github.com/hotheadhacker/no-as-a-service) - No-as-a-Service (NaaS) is a simple API that returns a random rejection reason. Use it when you need a realistic excuse, a fun “no,” or want to simulate being turned down in style. \[*MIT License*\] (⭐️8046)
   - [janarosmonaliev/github-globe](https://github.com/janarosmonaliev/github-globe) - The Globe from Github's homepage implemented in ThreeJS with beautiful shading. \[*MIT License*\] (⭐️1225)
   - [kbrsh/moon](https://github.com/kbrsh/moon) - 🌙 The minimal & fast library for functional user interfaces \[*MIT License*\] (⭐️5940)
-  - [lowlighter/metrics](https://github.com/lowlighter/metrics) - 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON! \[*MIT License*\] (⭐️17565)
+  - [lowlighter/metrics](https://github.com/lowlighter/metrics) - 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON! \[*MIT License*\] (⭐️17568)
   - [nelsonmestevao/dotfiles](https://github.com/nelsonmestevao/dotfiles) - :penguin: Configuration files (⭐️110)
   - [nomisaur/setConst](https://github.com/nomisaur/setConst) - Const is super useful for writing better code, but don't you sometimes wish you could reassign it? (⭐️21)
   - [RockstarLang/rockstar](https://github.com/RockstarLang/rockstar) - Home of the Rockstar programming language \[*GNU AGPLv3*\] (⭐️6876)
@@ -190,11 +190,11 @@ Total starred repositories: `451`
 
 ## Jupyter Notebook
 
-  - [dafriedman97/mlbook](https://github.com/dafriedman97/mlbook) - Repository for the free online book Machine Learning from Scratch (link below!) \[*MIT License*\] (⭐️1298)
+  - [dafriedman97/mlbook](https://github.com/dafriedman97/mlbook) - Repository for the free online book Machine Learning from Scratch (link below!) \[*MIT License*\] (⭐️1299)
 
 ## Kotlin
 
-  - [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.  (⭐️3830)
+  - [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.  (⭐️3831)
 
 ## Lua
 
@@ -204,7 +204,7 @@ Total starred repositories: `451`
   - [andweeb/presence.nvim](https://github.com/andweeb/presence.nvim) - Discord Rich Presence for Neovim (⭐️966)
   - [axkirillov/telescope-changed-files](https://github.com/axkirillov/telescope-changed-files) - Telescope picker to browse changed files between your branch and develop \[*MIT License*\] (⭐️14) *Archived!*
   - [datwaft/bubbly.nvim](https://github.com/datwaft/bubbly.nvim) - Bubbly statusline for neovim \[*MIT License*\] (⭐️176) *Archived!*
-  - [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) - A Neovim plugin that displays interactive vertical scrollbars and signs. \[*MIT License*\] (⭐️707)
+  - [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) - A Neovim plugin that displays interactive vertical scrollbars and signs. \[*MIT License*\] (⭐️708)
   - [dundalek/bloat.nvim](https://github.com/dundalek/bloat.nvim) - Neovim plugin to analyze and visualize code size of used plugins to uncover bloat. \[*MIT License*\] (⭐️80)
   - [filipdutescu/renamer.nvim](https://github.com/filipdutescu/renamer.nvim) - VS Code-like renaming UI for Neovim, writen in Lua. \[*Apache License 2.0*\] (⭐️319)
   - [folke/neodev.nvim](https://github.com/folke/neodev.nvim) - 💻  Neovim setup for init.lua and plugin development with full signature help, docs and completion for the nvim lua API. \[*Apache License 2.0*\] (⭐️1981) *Archived!*
@@ -219,26 +219,26 @@ Total starred repositories: `451`
   - [kristijanhusak/neovim-config](https://github.com/kristijanhusak/neovim-config) - Neovim configuration (⭐️269)
   - [ldelossa/litee.nvim](https://github.com/ldelossa/litee.nvim) - A framework for building Neovim plugins (⭐️466)
   - [lewis6991/impatient.nvim](https://github.com/lewis6991/impatient.nvim) - Improve startup time for Neovim \[*MIT License*\] (⭐️1171) *Archived!*
-  - [LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server) - A language server that offers Lua language support - programmed in Lua (⭐️4439)
+  - [LuaLS/lua-language-server](https://github.com/LuaLS/lua-language-server) - A language server that offers Lua language support - programmed in Lua (⭐️4440)
   - [MeanderingProgrammer/render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim) - Improve viewing Markdown in Neovim \[*MIT License*\] (⭐️5356)
   - [michaelb/Conky-Minimalism-tweaked](https://github.com/michaelb/Conky-Minimalism-tweaked) - Tweak of Conky-Minimalism to consume less ressources and better fit my needs \[*MIT License*\] (⭐️4)
-  - [ms-jpq/coq_nvim](https://github.com/ms-jpq/coq_nvim) - Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization. \[*GNU GPLv3*\] (⭐️3811)
+  - [ms-jpq/coq_nvim](https://github.com/ms-jpq/coq_nvim) - Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization. \[*GNU GPLv3*\] (⭐️3812)
   - [NMAC427/guess-indent.nvim](https://github.com/NMAC427/guess-indent.nvim) - Automatic indentation style detection for Neovim \[*MIT License*\] (⭐️672)
   - [notomo/gesture.nvim](https://github.com/notomo/gesture.nvim) - Mouse gesture plugin for neovim \[*MIT License*\] (⭐️545)
   - [notomo/vusted](https://github.com/notomo/vusted) - A busted wrapper for testing neovim plugin \[*MIT License*\] (⭐️88) *Archived!*
-  - [NvChad/NvChad](https://github.com/NvChad/NvChad) - Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. \[*GNU GPLv3*\] (⭐️28593)
+  - [NvChad/NvChad](https://github.com/NvChad/NvChad) - Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. \[*GNU GPLv3*\] (⭐️28594)
   - [nvim-lua/completion-nvim](https://github.com/nvim-lua/completion-nvim) - A async completion framework aims to provide completion to neovim's built in LSP written in Lua \[*Apache License 2.0*\] (⭐️955) *Archived!*
   - [nvim-lua/diagnostic-nvim](https://github.com/nvim-lua/diagnostic-nvim) - A wrapper for neovim built in LSP diagnosis config \[*Apache License 2.0*\] (⭐️216) *Archived!*
-  - [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) - A launch point for your personal nvim configuration \[*MIT License*\] (⭐️31770)
+  - [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) - A launch point for your personal nvim configuration \[*MIT License*\] (⭐️31774)
   - [nvim-lua/lsp_extensions.nvim](https://github.com/nvim-lua/lsp_extensions.nvim) - Repo to hold a bunch of info & extension callbacks for built-in LSP. Use at your own risk :wink: \[*MIT License*\] (⭐️208) *Archived!*
   - [nvim-lua/plenary.nvim](https://github.com/nvim-lua/plenary.nvim) - plenary: full; complete; entire; absolute; unqualified. All the lua functions I don't want to write twice. \[*MIT License*\] (⭐️3590)
   - [nvim-neotest/neotest](https://github.com/nvim-neotest/neotest) - An extensible framework for interacting with tests within NeoVim. \[*MIT License*\] (⭐️3123)
   - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode) - Org mode clone written in Lua for Neovim 0.12.0+. \[*MIT License*\] (⭐️3968)
   - [nvim-telescope/telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim) - A telescope.nvim extension that offers intelligent prioritization when selecting files from your editing history. \[*MIT License*\] (⭐️919)
   - [nvim-telescope/telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim) -  \[*MIT License*\] (⭐️217)
-  - [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) - Find, Filter, Preview, Pick. All lua, all the time. \[*MIT License*\] (⭐️19998)
+  - [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) - Find, Filter, Preview, Pick. All lua, all the time. \[*MIT License*\] (⭐️20004)
   - [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) - A file explorer tree for neovim written in lua (⭐️8708)
-  - [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) - Nvim Treesitter configurations and abstraction layer \[*Apache License 2.0*\] (⭐️14721)
+  - [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) - Nvim Treesitter configurations and abstraction layer \[*Apache License 2.0*\] (⭐️14722)
   - [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) -  \[*Apache License 2.0*\] (⭐️2832)
   - [nvim-treesitter/playground](https://github.com/nvim-treesitter/playground) - Treesitter playground integrated into Neovim \[*Apache License 2.0*\] (⭐️920) *Archived!*
   - [nvimdev/galaxyline.nvim](https://github.com/nvimdev/galaxyline.nvim) - neovim statusline plugin written in lua  \[*MIT License*\] (⭐️904)
@@ -250,7 +250,7 @@ Total starred repositories: `451`
   - [rest-nvim/rest.nvim](https://github.com/rest-nvim/rest.nvim) - A very fast, powerful, extensible and asynchronous Neovim HTTP client written in Lua. \[*GNU GPLv3*\] (⭐️2075)
   - [RishabhRD/nvim-lsputils](https://github.com/RishabhRD/nvim-lsputils) - Better defaults for nvim-lsp actions (⭐️483)
   - [RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate) - illuminate.vim - (Neo)Vim plugin for automatically highlighting other uses of the word under the cursor using either LSP, Tree-sitter, or regex matching. \[*MIT License*\] (⭐️2478)
-  - [saecki/crates.nvim](https://github.com/saecki/crates.nvim) - A neovim plugin that helps managing crates.io dependencies \[*MIT License*\] (⭐️1134)
+  - [saecki/crates.nvim](https://github.com/saecki/crates.nvim) - A neovim plugin that helps managing crates.io dependencies \[*MIT License*\] (⭐️1135)
   - [simrat39/rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim) - Tools for better development in rust using neovim's builtin lsp \[*MIT License*\] (⭐️2116) *Archived!*
   - [simrat39/symbols-outline.nvim](https://github.com/simrat39/symbols-outline.nvim) - A tree like view for symbols in Neovim using the Language Server Protocol. Supports all your favourite languages. \[*MIT License*\] (⭐️1828) *Archived!*
   - [tamton-aquib/duck.nvim](https://github.com/tamton-aquib/duck.nvim) - A duck that waddles arbitrarily in neovim. \[*MIT License*\] (⭐️756)
@@ -258,7 +258,7 @@ Total starred repositories: `451`
   - [tzachar/compe-tabnine](https://github.com/tzachar/compe-tabnine) - TabNine source for hrsh7th/nvim-compe \[*Modified BSD License*\] (⭐️52) *Archived!*
   - [Vigemus/iron.nvim](https://github.com/Vigemus/iron.nvim) - Interactive Repl Over Neovim \[*Modified BSD License*\] (⭐️1377)
   - [vigoux/treesitter-context.nvim](https://github.com/vigoux/treesitter-context.nvim) - A context.vim clone powered by treesitter. \[*Apache License 2.0*\] (⭐️17) *Archived!*
-  - [windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag) - Use treesitter to auto close and auto rename html tag \[*MIT License*\] (⭐️2135)
+  - [windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag) - Use treesitter to auto close and auto rename html tag \[*MIT License*\] (⭐️2136)
   - [windwp/windline.nvim](https://github.com/windwp/windline.nvim) - Animation statusline, floating window statusline. Use lua + luv make some wind \[*MIT License*\] (⭐️540)
   - [Xuyuanp/scrollbar.nvim](https://github.com/Xuyuanp/scrollbar.nvim) - scrollbar for neovim \[*Apache License 2.0*\] (⭐️287)
   - [ya2s/nvim-nonicons](https://github.com/ya2s/nvim-nonicons) - Icon set using nonicons for neovim plugins and settings (⭐️337)
@@ -273,15 +273,15 @@ Total starred repositories: `451`
 
 ## PHP
 
-  - [alexjustesen/speedtest-tracker](https://github.com/alexjustesen/speedtest-tracker) - Speedtest Tracker is a self-hosted application that monitors the performance and uptime of your internet connection. \[*MIT License*\] (⭐️6162)
-  - [getshlink/shlink](https://github.com/getshlink/shlink) - The definitive self-hosted URL shortener \[*MIT License*\] (⭐️5497)
+  - [alexjustesen/speedtest-tracker](https://github.com/alexjustesen/speedtest-tracker) - Speedtest Tracker is a self-hosted application that monitors the performance and uptime of your internet connection. \[*MIT License*\] (⭐️6166)
+  - [getshlink/shlink](https://github.com/getshlink/shlink) - The definitive self-hosted URL shortener \[*MIT License*\] (⭐️5499)
   - [mrconter1/rustc-php](https://github.com/mrconter1/rustc-php) - A Rust compiler with ownership checking, written in PHP (⭐️370)
   - [nekromoff/kde-migrant](https://github.com/nekromoff/kde-migrant) - KDE Migrant allows you to migrate your existing KDE/Plasma/apps configuration to a new computer. Good when changing computers or cloning one user configuration for other users. \[*MIT License*\] (⭐️98)
   - [phoronix-test-suite/phoronix-test-suite](https://github.com/phoronix-test-suite/phoronix-test-suite) - The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software. \[*GNU GPLv3*\] (⭐️3176)
 
 ## PLSQL
 
-  - [NawfalMotii79/PLFM_RADAR](https://github.com/NawfalMotii79/PLFM_RADAR) - Open-source, low-cost 10.5 GHz PLFM phased array RADAR system (⭐️27734)
+  - [NawfalMotii79/PLFM_RADAR](https://github.com/NawfalMotii79/PLFM_RADAR) - Open-source, low-cost 10.5 GHz PLFM phased array RADAR system (⭐️27740)
 
 ## PowerShell
 
@@ -292,9 +292,9 @@ Total starred repositories: `451`
   - [adamoutler/byzantine-fizzbuzz](https://github.com/adamoutler/byzantine-fizzbuzz) - Zero-Trust Byzantine Consensus FizzBuzz (No Modulo/Division) adjudicated by Ollama LLM Committee (⭐️2)
   - [AlfredoSequeida/fvid](https://github.com/AlfredoSequeida/fvid) - fvid is a project that aims to encode any file as a video using 1-bit color images to survive compression algorithms for data retrieval. \[*MIT License*\] (⭐️361)
   - [alstr/todo-to-issue-action](https://github.com/alstr/todo-to-issue-action) - Action that converts TODO comments to GitHub issues on push. \[*MIT License*\] (⭐️800)
-  - [ansible/ansible](https://github.com/ansible/ansible) - Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. \[*GNU GPLv3*\] (⭐️72057)
+  - [ansible/ansible](https://github.com/ansible/ansible) - Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. \[*GNU GPLv3*\] (⭐️72087)
   - [appcove/127-0-0-1.dev](https://github.com/appcove/127-0-0-1.dev) -  \[*BSD 2-Clause "Simplified" License*\] (⭐️16)
-  - [benbusby/whoogle-search](https://github.com/benbusby/whoogle-search) - A self-hosted, ad-free, privacy-respecting metasearch engine \[*MIT License*\] (⭐️11537) *Archived!*
+  - [benbusby/whoogle-search](https://github.com/benbusby/whoogle-search) - A self-hosted, ad-free, privacy-respecting metasearch engine \[*MIT License*\] (⭐️11538) *Archived!*
   - [codota/tabnine-vim](https://github.com/codota/tabnine-vim) - Vim client for TabNine. https://vimawesome.com/plugin/tabnine-vim \[*GNU GPLv3*\] (⭐️663) *Archived!*
   - [ConnorJL/GPT2](https://github.com/ConnorJL/GPT2) - An implementation of training for GPT2, supports TPUs \[*MIT License*\] (⭐️1410)
   - [critiqjo/lldb.nvim](https://github.com/critiqjo/lldb.nvim) - This repository was moved to (⭐️26)
@@ -302,14 +302,14 @@ Total starred repositories: `451`
   - [dccsillag/magma-nvim](https://github.com/dccsillag/magma-nvim) - Interact with Jupyter from NeoVim. \[*GNU GPLv3*\] (⭐️1249)
   - [deepjyoti30/ytmdl](https://github.com/deepjyoti30/ytmdl) - A simple app to get songs from YouTube in mp3 format with artist name, album name etc from sources like iTunes, Spotify, LastFM, Deezer, Gaana etc. \[*MIT License*\] (⭐️3562)
   - [dpnkrpl/HighlightedCS](https://github.com/dpnkrpl/HighlightedCS) - Popular computer science books (PDF) with highlighting :) add yours now \[*The Unlicense*\] (⭐️128)
-  - [gaogaotiantian/viztracer](https://github.com/gaogaotiantian/viztracer) - A debugging and profiling tool that can trace and visualize python code execution \[*Apache License 2.0*\] (⭐️7823)
-  - [google/python-fire](https://github.com/google/python-fire) - Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. (⭐️28239)
+  - [gaogaotiantian/viztracer](https://github.com/gaogaotiantian/viztracer) - A debugging and profiling tool that can trace and visualize python code execution \[*Apache License 2.0*\] (⭐️7822)
+  - [google/python-fire](https://github.com/google/python-fire) - Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. (⭐️28238)
   - [google/vroom](https://github.com/google/vroom) - Launch vim tests \[*Apache License 2.0*\] (⭐️274) *Archived!*
   - [hyiltiz/vim-plugins-profile](https://github.com/hyiltiz/vim-plugins-profile) - :clock4: Profile Vim's plugins, generate awesome statistics and optimize (n)vim startup time \[*GNU GPLv3*\] (⭐️626)
   - [intel/gprofiler](https://github.com/intel/gprofiler) - gProfiler is a system-wide profiler, combining multiple sampling profilers to produce unified visualization of what your CPU is spending time on. \[*Apache License 2.0*\] (⭐️855)
   - [iwanders/socketserverREPL](https://github.com/iwanders/socketserverREPL) - A Python script to expose Python's interactive interpreter over TCP. \[*MIT License*\] (⭐️18)
   - [jina-ai/dalle-flow](https://github.com/jina-ai/dalle-flow) - 🌊 A Human-in-the-Loop workflow for creating HD images from text (⭐️2825)
-  - [kingoflolz/mesh-transformer-jax](https://github.com/kingoflolz/mesh-transformer-jax) - Model parallel transformers in JAX and Haiku \[*Apache License 2.0*\] (⭐️6387)
+  - [kingoflolz/mesh-transformer-jax](https://github.com/kingoflolz/mesh-transformer-jax) - Model parallel transformers in JAX and Haiku \[*Apache License 2.0*\] (⭐️6388)
   - [koaning/gitcharts](https://github.com/koaning/gitcharts) -  (⭐️145)
   - [KristoforMaynard/music-tag](https://github.com/KristoforMaynard/music-tag) - Simple interface to edit audio file metadata \[*MIT License*\] (⭐️148)
   - [loganmarchione/homelab-svg-assets](https://github.com/loganmarchione/homelab-svg-assets) - Full-color SVG icons of homelab-related software, products, and brands \[*MIT License*\] (⭐️1263)
@@ -320,33 +320,33 @@ Total starred repositories: `451`
   - [michaelb/go-passwd-crack](https://github.com/michaelb/go-passwd-crack) - educational (mainly for myself) project about encryption on Linux machines (⭐️1)
   - [michaelb/memoization-python](https://github.com/michaelb/memoization-python) - Use a python quirk to memoize functions easily (⭐️1)
   - [michaelb/michaelb](https://github.com/michaelb/michaelb) -  (⭐️6)
-  - [mxrch/GHunt](https://github.com/mxrch/GHunt) - 🕵️‍♂️ Offensive Google framework. (⭐️20114)
-  - [Nezreka/SoulSync](https://github.com/Nezreka/SoulSync) - Intelligent Music & Video Automation Platform (⭐️2479)
+  - [mxrch/GHunt](https://github.com/mxrch/GHunt) - 🕵️‍♂️ Offensive Google framework. (⭐️20122)
+  - [Nezreka/SoulSync](https://github.com/Nezreka/SoulSync) - Intelligent Music & Video Automation Platform (⭐️2480)
   - [nidhaloff/igel](https://github.com/nidhaloff/igel) - a delightful machine learning tool that allows you to train, test, and use models without writing code \[*MIT License*\] (⭐️3136)
   - [nschloe/meshio](https://github.com/nschloe/meshio) - :spider_web: input/output for many mesh formats \[*MIT License*\] (⭐️2355)
-  - [olalie/tapmap](https://github.com/olalie/tapmap) - Watch your computer connect across the internet in real time. Discover the world behind your apps. \[*MIT License*\] (⭐️1815)
+  - [olalie/tapmap](https://github.com/olalie/tapmap) - Watch your computer connect across the internet in real time. Discover the world behind your apps. \[*MIT License*\] (⭐️1887)
   - [openai/glide-text2im](https://github.com/openai/glide-text2im) - GLIDE: a diffusion-based text-conditional image synthesis model \[*MIT License*\] (⭐️3681) *Archived!*
-  - [p-e-w/heretic](https://github.com/p-e-w/heretic) - Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more \[*GNU AGPLv3*\] (⭐️49875) *Archived!*
-  - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss. (⭐️112704)
-  - [paramiko/paramiko](https://github.com/paramiko/paramiko) - The leading native Python SSHv2 protocol library. \[*GNU LGPLv2.1*\] (⭐️9926)
-  - [Prayag2/konsave](https://github.com/Prayag2/konsave) - A command line program written in Python to let you backup your dotfiles and switch to other ones in an instant. Works out-of-the box on KDE Plasma! \[*GNU GPLv3*\] (⭐️1596)
-  - [pytube/pytube](https://github.com/pytube/pytube) - Lightweight, dependency-free Python library and CLI for downloading YouTube videos, playlists, and captions. \[*The Unlicense*\] (⭐️13212)
+  - [p-e-w/heretic](https://github.com/p-e-w/heretic) - Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more \[*GNU AGPLv3*\] (⭐️49957) *Archived!*
+  - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss. (⭐️112737)
+  - [paramiko/paramiko](https://github.com/paramiko/paramiko) - The leading native Python SSHv2 protocol library. \[*GNU LGPLv2.1*\] (⭐️9928)
+  - [Prayag2/konsave](https://github.com/Prayag2/konsave) - A command line program written in Python to let you backup your dotfiles and switch to other ones in an instant. Works out-of-the box on KDE Plasma! \[*GNU GPLv3*\] (⭐️1598)
+  - [pytube/pytube](https://github.com/pytube/pytube) - Lightweight, dependency-free Python library and CLI for downloading YouTube videos, playlists, and captions. \[*The Unlicense*\] (⭐️13211)
   - [quodlibet/quodlibet](https://github.com/quodlibet/quodlibet) - Music player and music library manager for Linux, Windows, and macOS \[*GNU GPLv2*\] (⭐️1779)
-  - [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython) - What the f*ck Python? 😱 \[*Do What The F*ck You Want To Public License*\] (⭐️37170)
+  - [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython) - What the f*ck Python? 😱 \[*Do What The F*ck You Want To Public License*\] (⭐️37172)
   - [scdl-org/scdl](https://github.com/scdl-org/scdl) - Soundcloud Music Downloader \[*GNU GPLv2*\] (⭐️4226)
   - [scottvr/wtffmpeg](https://github.com/scottvr/wtffmpeg) - A minimal character terminal (console) REPL UI for controlling ffmpeg via natural language descriptions of input files and the desired outcome, powered by local or remote LLM. Shell-style history with arrow keys support, !subshell support, /slash REPL op commands, run-time, env, and cli configuration. \[*MIT License*\] (⭐️334)
-  - [simple-login/app](https://github.com/simple-login/app) - The SimpleLogin back-end and web app \[*GNU AGPLv3*\] (⭐️7220)
+  - [simple-login/app](https://github.com/simple-login/app) - The SimpleLogin back-end and web app \[*GNU AGPLv3*\] (⭐️7225)
   - [SinaKhalili/Folders.py](https://github.com/SinaKhalili/Folders.py) - Implementation of the Folders📂 esoteric programming language, a language with no code and just folders. \[*MIT License*\] (⭐️456)
   - [spikedoanz/tensor-tic-tac-toe](https://github.com/spikedoanz/tensor-tic-tac-toe) - parallelized hyperdimensional tictactoe (⭐️129)
   - [Stypox/song-downloader](https://github.com/Stypox/song-downloader) - Downloads songs and playlists from Youtube as MP3s and deduces their artist, name... (⭐️17)
   - [tom-doerr/codex-readme](https://github.com/tom-doerr/codex-readme) - Revolutionize your project documentation with the Codex-README generator, utilizing OpenAI's Codex for intelligent README creation. \[*MIT License*\] (⭐️403)
   - [tom-doerr/zsh_codex](https://github.com/tom-doerr/zsh_codex) - This is a ZSH plugin that enables you to use OpenAI's Codex AI in the command line. \[*MIT License*\] (⭐️1731)
   - [traxys/micro-tiling](https://github.com/traxys/micro-tiling) - Microservice tiling generator, using intuitive protocols \[*GNU GPLv3*\] (⭐️4)
-  - [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. \[*Apache License 2.0*\] (⭐️85150)
+  - [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. \[*Apache License 2.0*\] (⭐️85262)
   - [uqfoundation/klepto](https://github.com/uqfoundation/klepto) - persistent caching to memory, disk, or database (⭐️276)
   - [viu-media/viu](https://github.com/viu-media/viu) - Your browser anime experience from the terminal \[*The Unlicense*\] (⭐️1070) *Archived!*
   - [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python) - Python SDK for local and cloud background removal (pip install withoutbg) (⭐️1325)
-  - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader \[*The Unlicense*\] (⭐️218208)
+  - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader \[*The Unlicense*\] (⭐️218467)
 
 ## RenderScript
 
@@ -355,9 +355,9 @@ Total starred repositories: `451`
 ## Ruby
 
   - [AndrewRadev/vimrunner](https://github.com/AndrewRadev/vimrunner) - Control a vim instance through ruby code \[*MIT License*\] (⭐️241)
-  - [jordansissel/fpm](https://github.com/jordansissel/fpm) - Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity. (⭐️11527)
-  - [lobsters/lobsters](https://github.com/lobsters/lobsters) - Computing-focused community centered around link aggregation and discussion (⭐️4882)
-  - [mame/quine-relay](https://github.com/mame/quine-relay) - An uroboros program with 100+ programming languages (⭐️14640)
+  - [jordansissel/fpm](https://github.com/jordansissel/fpm) - Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity. (⭐️11528)
+  - [lobsters/lobsters](https://github.com/lobsters/lobsters) - Computing-focused community centered around link aggregation and discussion (⭐️4883)
+  - [mame/quine-relay](https://github.com/mame/quine-relay) - An uroboros program with 100+ programming languages (⭐️14641)
   - [mame/radiation-hardened-quine](https://github.com/mame/radiation-hardened-quine) - A robust quine program that works even after any one character is deleted. (⭐️710)
 
 ## Rust
@@ -366,51 +366,51 @@ Total starred repositories: `451`
   - [agersant/polaris](https://github.com/agersant/polaris) - Polaris is a music streaming application, designed to let you enjoy your music collection from any computer or mobile device. \[*MIT License*\] (⭐️2757)
   - [ajour/ajour](https://github.com/ajour/ajour) - A World of Warcraft addon manager written in Rust. \[*GNU GPLv3*\] (⭐️1005) *Archived!*
   - [al8n/stretto](https://github.com/al8n/stretto) - Stretto is a Rust implementation for Dgraph's ristretto (https://github.com/dgraph-io/ristretto). A high performance memory-bound Rust cache. \[*Apache License 2.0*\] (⭐️437)
-  - [apache/asyncband](https://github.com/apache/asyncband) - Apache Asyncband™: Composable, runtime-agnostic concurrency building blocks for async Rust. \[*Apache License 2.0*\] (⭐️347)
-  - [Automattic/harper](https://github.com/Automattic/harper) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered \[*Apache License 2.0*\] (⭐️18610)
-  - [baoyachi/shadow-rs](https://github.com/baoyachi/shadow-rs) - A build-time information stored in your rust project.(binary,lib,cdylib,dylib,wasm) \[*MIT License*\] (⭐️707)
+  - [apache/asyncband](https://github.com/apache/asyncband) - Apache Asyncband™: Composable, runtime-agnostic concurrency building blocks for async Rust. \[*Apache License 2.0*\] (⭐️349)
+  - [Automattic/harper](https://github.com/Automattic/harper) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered \[*Apache License 2.0*\] (⭐️18620)
+  - [baoyachi/shadow-rs](https://github.com/baoyachi/shadow-rs) - A build-time information stored in your rust project.(binary,lib,cdylib,dylib,wasm) \[*MIT License*\] (⭐️708)
   - [ben0x539/totally-safe-transmute](https://github.com/ben0x539/totally-safe-transmute) -  (⭐️260)
-  - [bheisler/criterion.rs](https://github.com/bheisler/criterion.rs) - Statistics-driven benchmarking library for Rust \[*Apache License 2.0*\] (⭐️5564)
+  - [bheisler/criterion.rs](https://github.com/bheisler/criterion.rs) - Statistics-driven benchmarking library for Rust \[*Apache License 2.0*\] (⭐️5565)
   - [bnjbvr/rouille](https://github.com/bnjbvr/rouille) - Rust programming, in French. (⭐️1782)
-  - [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket) - An operating system designed for hosting containers (⭐️9724)
+  - [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket) - An operating system designed for hosting containers (⭐️9726)
   - [char-ptr/bsod-rs](https://github.com/char-ptr/bsod-rs) - The safest library on the block. Calling the bsod function will cause a blue screen of death. \[*The Unlicense*\] (⭐️132)
   - [conradludgate/rustyguard](https://github.com/conradludgate/rustyguard) - WireGuard(R) impl in pure rust (⭐️87)
-  - [crate-ci/cargo-release](https://github.com/crate-ci/cargo-release) - Cargo subcommand `release`: everything about releasing a rust crate. \[*Apache License 2.0*\] (⭐️1607)
+  - [crate-ci/cargo-release](https://github.com/crate-ci/cargo-release) - Cargo subcommand `release`: everything about releasing a rust crate. \[*Apache License 2.0*\] (⭐️1606)
   - [crev-dev/cargo-crev](https://github.com/crev-dev/cargo-crev) - A cryptographically verifiable code review system for the cargo (Rust) package manager. \[*Apache License 2.0*\] (⭐️2346)
   - [crocuda/boulette](https://github.com/crocuda/boulette) - A terminal confirmation prompt that prevents you from accidentally damaging remote hosts. \[*GNU GPLv2*\] (⭐️168)
-  - [dandavison/delta](https://github.com/dandavison/delta) - An interface for git, diff, blame, grep/ripgrep, and local code review \[*MIT License*\] (⭐️33156)
-  - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs \[*GNU AGPLv3*\] (⭐️73267)
-  - [diesel-rs/diesel](https://github.com/diesel-rs/diesel) - A safe, extensible ORM and Query Builder for Rust \[*Apache License 2.0*\] (⭐️14352)
-  - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) - Fullstack app framework for web, desktop, and mobile. \[*Apache License 2.0*\] (⭐️40266)
+  - [dandavison/delta](https://github.com/dandavison/delta) - An interface for git, diff, blame, grep/ripgrep, and local code review \[*MIT License*\] (⭐️33161)
+  - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs \[*GNU AGPLv3*\] (⭐️73318)
+  - [diesel-rs/diesel](https://github.com/diesel-rs/diesel) - A safe, extensible ORM and Query Builder for Rust \[*Apache License 2.0*\] (⭐️14356)
+  - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) - Fullstack app framework for web, desktop, and mobile. \[*Apache License 2.0*\] (⭐️40271)
   - [dranikpg/simple-rays](https://github.com/dranikpg/simple-rays) - Simple ray tracer written in Rust (⭐️193)
-  - [Dusk-Labs/dim](https://github.com/Dusk-Labs/dim) - Dim, a media manager fueled by dark forces. \[*GNU AGPLv3*\] (⭐️4122)
+  - [Dusk-Labs/dim](https://github.com/Dusk-Labs/dim) - Dim, a media manager fueled by dark forces. \[*GNU AGPLv3*\] (⭐️4123)
   - [dzamkov/deep-learning-test](https://github.com/dzamkov/deep-learning-test) - Messing around with deep learning (⭐️11)
-  - [embassy-rs/embassy](https://github.com/embassy-rs/embassy) - Modern embedded framework, using Rust and async. \[*Apache License 2.0*\] (⭐️10265)
-  - [emilk/egui](https://github.com/emilk/egui) - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native \[*Apache License 2.0*\] (⭐️33037)
+  - [embassy-rs/embassy](https://github.com/embassy-rs/embassy) - Modern embedded framework, using Rust and async. \[*Apache License 2.0*\] (⭐️10268)
+  - [emilk/egui](https://github.com/emilk/egui) - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native \[*Apache License 2.0*\] (⭐️33057)
   - [ErichDonGubler/new-rust-project](https://github.com/ErichDonGubler/new-rust-project) - Erich's preferred starter kit for new Github projects using Rust. \[*Mozilla Public License 2.0*\] (⭐️6)
   - [euclio/vim-markdown-composer](https://github.com/euclio/vim-markdown-composer) - An asynchronous markdown preview plugin for Vim and Neovim. (⭐️625)
-  - [evcxr/evcxr](https://github.com/evcxr/evcxr) -  (⭐️6548)
+  - [evcxr/evcxr](https://github.com/evcxr/evcxr) -  (⭐️6551)
   - [facet-rs/facet](https://github.com/facet-rs/facet) - Rust reflection, serialization, deserialization, pretty printing, etc. — the last proc macro you should need \[*Apache License 2.0*\] (⭐️2601)
   - [faokunega/pg-embed](https://github.com/faokunega/pg-embed) - Run a Postgresql database locally on Linux, MacOS or Windows as part of another Rust application or test. \[*MIT License*\] (⭐️180)
   - [fedemagnani/metaglio](https://github.com/fedemagnani/metaglio) - A minimalistic network metal I/O library in Rust for macOS (⭐️1)
   - [galileo-map/galileo](https://github.com/galileo-map/galileo) - General purpose cross-platform GIS-rendering library written in Rust \[*Apache License 2.0*\] (⭐️663)
   - [gdt-tools/gdt-cpus-rs](https://github.com/gdt-tools/gdt-cpus-rs) - Game Developer's Toolkit for CPU Management \[*Apache License 2.0*\] (⭐️120)
-  - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) - Comfortably monitor your network traffic 🕵️‍♂️ \[*Apache License 2.0*\] (⭐️44210)
+  - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) - Comfortably monitor your network traffic 🕵️‍♂️ \[*Apache License 2.0*\] (⭐️44239)
   - [h33p/cglue](https://github.com/h33p/cglue) - Rust ABI safe code generator \[*MIT License*\] (⭐️191)
   - [hexagonal-sun/moss-kernel](https://github.com/hexagonal-sun/moss-kernel) - Rust Linux-compatible kernel \[*MIT License*\] (⭐️1974)
-  - [hotpath-rs/hotpath](https://github.com/hotpath-rs/hotpath) - Rust profiler for CPU, memory, SQL, HTTP, and async performance, with Prometheus and Grafana support. \[*MIT License*\] (⭐️1951)
+  - [hotpath-rs/hotpath](https://github.com/hotpath-rs/hotpath) - Rust profiler for CPU, memory, SQL, HTTP, and async performance, with Prometheus and Grafana support. \[*MIT License*\] (⭐️1953)
   - [hsa00000/urocissa](https://github.com/hsa00000/urocissa) - Urocissa is a self-hosted photos gallery designed to serve massive collections, capable of handling millions of images and videos. It is built using Rust and Vue. \[*MIT License*\] (⭐️303)
-  - [iced-rs/iced](https://github.com/iced-rs/iced) - A cross-platform GUI library for Rust, inspired by Elm \[*MIT License*\] (⭐️32390)
+  - [iced-rs/iced](https://github.com/iced-rs/iced) - A cross-platform GUI library for Rust, inspired by Elm \[*MIT License*\] (⭐️32387)
   - [iced-rs/iced_audio](https://github.com/iced-rs/iced_audio) - An extension to the Iced GUI library with useful widgets for audio applications \[*MIT License*\] (⭐️240)
   - [iced-rs/iced_aw](https://github.com/iced-rs/iced_aw) - Additional widgets for the Iced GUI library \[*MIT License*\] (⭐️698)
-  - [ikatson/rqbit](https://github.com/ikatson/rqbit) - A bittorrent client in Rust (⭐️2114)
+  - [ikatson/rqbit](https://github.com/ikatson/rqbit) - A bittorrent client in Rust (⭐️2122)
   - [inthehack/noshell](https://github.com/inthehack/noshell) - noshell, a no_std argument parser and a shell for constrained systems. \[*Apache License 2.0*\] (⭐️30)
   - [Jannchie/shields.rs](https://github.com/Jannchie/shields.rs) - A high-performance badge rendering engine written in Rust. As same as shields.io. \[*MIT License*\] (⭐️22)
   - [johnthagen/min-sized-rust](https://github.com/johnthagen/min-sized-rust) - 🦀 How to minimize Rust binary size 📦 https://github.com/johnthagen/min-sized-rust \[*MIT License*\] (⭐️9896)
-  - [kellnr/kellnr](https://github.com/kellnr/kellnr) - The registry for Rust crates \[*Apache License 2.0*\] (⭐️1146)
+  - [kellnr/kellnr](https://github.com/kellnr/kellnr) - The registry for Rust crates \[*Apache License 2.0*\] (⭐️1147)
   - [KillTheMule/nvim-rs](https://github.com/KillTheMule/nvim-rs) - A rust library for neovim clients  \[*Apache License 2.0*\] (⭐️271)
-  - [lapce/lapce](https://github.com/lapce/lapce) - Lightning-fast and Powerful Code Editor written in Rust \[*Apache License 2.0*\] (⭐️39280)
-  - [louis-e/arnis](https://github.com/louis-e/arnis) - Generate any location from the real world in Minecraft with a high level of detail. \[*Apache License 2.0*\] (⭐️19177)
+  - [lapce/lapce](https://github.com/lapce/lapce) - Lightning-fast and Powerful Code Editor written in Rust \[*Apache License 2.0*\] (⭐️39285)
+  - [louis-e/arnis](https://github.com/louis-e/arnis) - Generate any location from the real world in Minecraft with a high level of detail. \[*Apache License 2.0*\] (⭐️19190)
   - [lu-zero/cargo-c](https://github.com/lu-zero/cargo-c) - build and install C-compatible libraries \[*MIT License*\] (⭐️556)
   - [m1guelpf/auto-commit](https://github.com/m1guelpf/auto-commit) - A CLI tool that automatically writes commit messages for you. \[*MIT License*\] (⭐️1211)
   - [Mange/mpris-rs](https://github.com/Mange/mpris-rs) - Idiomatic MPRIS D-Bus interface library for Rust \[*Apache License 2.0*\] (⭐️95)
@@ -422,62 +422,62 @@ Total starred repositories: `451`
   - [michaelb/shogui](https://github.com/michaelb/shogui) - Shogi GUI using rust-sdl2 \[*zlib License*\] (⭐️1)
   - [michaelb/sniprun](https://github.com/michaelb/sniprun) - A neovim plugin to run lines/blocs of code (independently of the rest of the file), supporting multiples languages \[*MIT License*\] (⭐️1718)
   - [mmastrac/linktime](https://github.com/mmastrac/linktime) - Link-time initialization, destruction, scattered data collection macros for Rust \[*Apache License 2.0*\] (⭐️1110)
-  - [model-checking/kani](https://github.com/model-checking/kani) - A model checker for Rust programs. \[*Apache License 2.0*\] (⭐️3995)
+  - [model-checking/kani](https://github.com/model-checking/kani) - A model checker for Rust programs. \[*Apache License 2.0*\] (⭐️4001)
   - [modelfoxdotdev/modelfox](https://github.com/modelfoxdotdev/modelfox) - ModelFox makes it easy to train, deploy, and monitor machine learning models. (⭐️1460)
   - [molybdenumsoftware/michie](https://github.com/molybdenumsoftware/michie) - Rust attribute macro that adds memoization to a function (pronounced "Mickey") (⭐️23)
-  - [Morganamilo/paru](https://github.com/Morganamilo/paru) - Feature packed AUR helper \[*GNU GPLv3*\] (⭐️9187)
-  - [mozilla/rust-code-analysis](https://github.com/mozilla/rust-code-analysis) - Library to analyze and collect metrics on source code (⭐️477)
+  - [Morganamilo/paru](https://github.com/Morganamilo/paru) - Feature packed AUR helper \[*GNU GPLv3*\] (⭐️9188)
+  - [mozilla/rust-code-analysis](https://github.com/mozilla/rust-code-analysis) - Library to analyze and collect metrics on source code (⭐️478)
   - [nick42d/youtui](https://github.com/nick42d/youtui) - TUI and API for YouTube Music written in Rust \[*MIT License*\] (⭐️214)
   - [nicolas-van/rust-cross-compile-example](https://github.com/nicolas-van/rust-cross-compile-example) - A working example of multi targets compilation for Rust using Github Actions. Supports Windows, MacOSX, x86_64, ARM and Raspberry PI Linux. \[*MIT License*\] (⭐️63)
   - [noib3/nvim-oxi](https://github.com/noib3/nvim-oxi) - :link: Rust bindings to all things Neovim \[*MIT License*\] (⭐️1141)
   - [nuta/kerla](https://github.com/nuta/kerla) - A new operating system kernel with Linux binary compatibility written in Rust. (⭐️3474)
   - [nvzqz/impls](https://github.com/nvzqz/impls) - A Rust macro to determine if a type implements a logical trait expression \[*Apache License 2.0*\] (⭐️268)
-  - [o2sh/onefetch](https://github.com/o2sh/onefetch) - Command-line Git information tool \[*MIT License*\] (⭐️12123)
+  - [o2sh/onefetch](https://github.com/o2sh/onefetch) - Command-line Git information tool \[*MIT License*\] (⭐️12126)
   - [omarmhaimdat/pepe](https://github.com/omarmhaimdat/pepe) - Fast HTTP load testing tool with a live terminal dashboard. Ramp to find capacity, replay access logs, test OpenAPI specs, chain requests, and watch nginx logs live. Written in Rust. \[*MIT License*\] (⭐️98)
   - [Peternator7/strum](https://github.com/Peternator7/strum) - A small rust library for adding custom derives to enums \[*MIT License*\] (⭐️2496)
-  - [polyfloyd/rust-id3](https://github.com/polyfloyd/rust-id3) - Moved to https://codeberg.org/polyfloyd/rust-id3 \[*MIT License*\] (⭐️259) *Archived!*
+  - [polyfloyd/rust-id3](https://github.com/polyfloyd/rust-id3) - Moved to https://codeberg.org/polyfloyd/rust-id3 \[*MIT License*\] (⭐️260) *Archived!*
   - [Property404/goto-label-rs](https://github.com/Property404/goto-label-rs) - "goto" implementation for Rust (⭐️96)
   - [quartzquark/chess](https://github.com/quartzquark/chess) - Chess GUI using rust-sdl2 and chess AI using minimax. \[*zlib License*\] (⭐️7)
   - [rs-ipfs/rust-ipfs](https://github.com/rs-ipfs/rust-ipfs) - The InterPlanetary File System (IPFS), implemented in Rust. \[*Apache License 2.0*\] (⭐️1277) *Archived!*
   - [rseclinux/ouma](https://github.com/rseclinux/ouma) - A hardened libc for GNU/Linux systems. \[*GNU LGPLv3*\] (⭐️76)
-  - [rust-lang/mdBook](https://github.com/rust-lang/mdBook) - Create book from markdown files. Like Gitbook but implemented in Rust \[*Mozilla Public License 2.0*\] (⭐️22426)
-  - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software. \[*Apache License 2.0*\] (⭐️122058)
-  - [rust-lang/rust-analyzer](https://github.com/rust-lang/rust-analyzer) - A Rust compiler front-end for IDEs \[*Apache License 2.0*\] (⭐️17166)
+  - [rust-lang/mdBook](https://github.com/rust-lang/mdBook) - Create book from markdown files. Like Gitbook but implemented in Rust \[*Mozilla Public License 2.0*\] (⭐️22431)
+  - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software. \[*Apache License 2.0*\] (⭐️122135)
+  - [rust-lang/rust-analyzer](https://github.com/rust-lang/rust-analyzer) - A Rust compiler front-end for IDEs \[*Apache License 2.0*\] (⭐️17173)
   - [rust-mobile/xbuild](https://github.com/rust-mobile/xbuild) - Cross compile rust to any platform (unmaintained) (⭐️673)
   - [rust-secure-code/cargo-supply-chain](https://github.com/rust-secure-code/cargo-supply-chain) - Gather author, contributor and publisher data on crates in your dependency graph. \[*Apache License 2.0*\] (⭐️358)
-  - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources. \[*Creative Commons Zero v1.0 Universal*\] (⭐️61870)
+  - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources. \[*Creative Commons Zero v1.0 Universal*\] (⭐️61904)
   - [rustic-music-player/rustic](https://github.com/rustic-music-player/rustic) - A self hosted music server with support for many streaming services \[*GNU GPLv3*\] (⭐️25)
   - [rustviz/rustviz](https://github.com/rustviz/rustviz) - Interactively Visualizing Ownership and Borrowing for Rust \[*MIT License*\] (⭐️2866)
   - [RustyNova016/musicbrainz_rs](https://github.com/RustyNova016/musicbrainz_rs) - A wrapper around the musicbrainz API \[*MIT License*\] (⭐️97)
   - [SeaDve/Mousai](https://github.com/SeaDve/Mousai) - Identify songs in seconds \[*GNU GPLv3*\] (⭐️1227)
   - [SeaDve/mpris-server](https://github.com/SeaDve/mpris-server) - Implement MPRIS D-Bus interface in your application \[*Mozilla Public License 2.0*\] (⭐️38)
-  - [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) - 🐚 A powerful relational ORM for Rust \[*Apache License 2.0*\] (⭐️10054)
-  - [Serial-ATA/lofty-rs](https://github.com/Serial-ATA/lofty-rs) - Audio metadata library \[*Apache License 2.0*\] (⭐️388)
+  - [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) - 🐚 A powerful relational ORM for Rust \[*Apache License 2.0*\] (⭐️10053)
+  - [Serial-ATA/lofty-rs](https://github.com/Serial-ATA/lofty-rs) - Audio metadata library \[*Apache License 2.0*\] (⭐️389)
   - [smolck/nvim-rpc-plugin-example](https://github.com/smolck/nvim-rpc-plugin-example) - Quick colorscheme changing example \[*MIT License*\] (⭐️7)
-  - [sonorahq/sonora](https://github.com/sonorahq/sonora) - A native, familiar music streaming client \[*GNU GPLv3*\] (⭐️4148)
+  - [sonorahq/sonora](https://github.com/sonorahq/sonora) - A native, familiar music streaming client \[*GNU GPLv3*\] (⭐️4178)
   - [srishanbhattarai/neovim-spotify](https://github.com/srishanbhattarai/neovim-spotify) - Neovim plugin to control Spotify and Apple Music  on macOS \[*MIT License*\] (⭐️71) *Archived!*
   - [taiki-e/cargo-llvm-cov](https://github.com/taiki-e/cargo-llvm-cov) - Cargo subcommand to easily use LLVM source-based code coverage (-C instrument-coverage). \[*Apache License 2.0*\] (⭐️1519)
   - [tdnguyen6/flexible-fn-rs](https://github.com/tdnguyen6/flexible-fn-rs) - Demonstration of flexible function calls in Rust with function overloading, named arguments and optional arguments \[*Apache License 2.0*\] (⭐️79)
   - [the-lean-crate/criner](https://github.com/the-lean-crate/criner) - A tool to mine crates.io and produce static websites \[*MIT License*\] (⭐️146)
-  - [TheAlexDev23/power-options](https://github.com/TheAlexDev23/power-options) - Most feature-complete Linux GUI power management solution. \[*MIT License*\] (⭐️381)
+  - [TheAlexDev23/power-options](https://github.com/TheAlexDev23/power-options) - Most feature-complete Linux GUI power management solution. \[*MIT License*\] (⭐️382)
   - [theseus-rs/postgresql-embedded](https://github.com/theseus-rs/postgresql-embedded) - Embed PostgreSQL database \[*Apache License 2.0*\] (⭐️417)
   - [tjdevries/rofl.nvim](https://github.com/tjdevries/rofl.nvim) - Rust On the FLY completion for neovim (⭐️63)
-  - [tokio-rs/console](https://github.com/tokio-rs/console) - a debugger for async rust! \[*MIT License*\] (⭐️4625)
-  - [tramhao/termusic](https://github.com/tramhao/termusic) - Music Player TUI written in Rust \[*GNU GPLv3*\] (⭐️2276)
+  - [tokio-rs/console](https://github.com/tokio-rs/console) - a debugger for async rust! \[*MIT License*\] (⭐️4626)
+  - [tramhao/termusic](https://github.com/tramhao/termusic) - Music Player TUI written in Rust \[*GNU GPLv3*\] (⭐️2277)
   - [traxys/rustc_codegen_lua](https://github.com/traxys/rustc_codegen_lua) - Rust codegen backend for lua \[*Apache License 2.0*\] (⭐️5)
   - [tree-sitter/rust-tree-sitter](https://github.com/tree-sitter/rust-tree-sitter) - Rust bindings to Tree-sitter \[*MIT License*\] (⭐️38) *Archived!*
-  - [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter) - An incremental parsing system for programming tools \[*MIT License*\] (⭐️27849)
+  - [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter) - An incremental parsing system for programming tools \[*MIT License*\] (⭐️27852)
   - [tsirysndr/music-player](https://github.com/tsirysndr/music-player) -  An extensible music server written in Rust , single binary, zero dependency  🚀🎵✨ \[*MIT License*\] (⭐️541)
   - [ugoa/monet](https://github.com/ugoa/monet) - First Rust async web framework with structured concurrency \[*MIT License*\] (⭐️111)
   - [usagi/rust-memory-container-cs](https://github.com/usagi/rust-memory-container-cs) - Rust Memory Container Cheat-sheet \[*MIT License*\] (⭐️2616)
-  - [Userwithaname/mellow](https://github.com/Userwithaname/mellow) - Distraction-free music listening \[*GNU GPLv3*\] (⭐️176)
-  - [willcrichton/flowistry](https://github.com/willcrichton/flowistry) - Flowistry is an IDE plugin for Rust that helps you focus on relevant code. \[*MIT License*\] (⭐️3082)
+  - [Userwithaname/mellow](https://github.com/Userwithaname/mellow) - Distraction-free music listening \[*GNU GPLv3*\] (⭐️177)
+  - [willcrichton/flowistry](https://github.com/willcrichton/flowistry) - Flowistry is an IDE plugin for Rust that helps you focus on relevant code. \[*MIT License*\] (⭐️3081)
   - [wrsturgeon/inator](https://github.com/wrsturgeon/inator) - An evil parsing library. \[*Mozilla Public License 2.0*\] (⭐️53)
   - [xd009642/tarpaulin](https://github.com/xd009642/tarpaulin) - A code coverage tool for Rust projects \[*Apache License 2.0*\] (⭐️3029)
   - [zahidkhawaja/rusty](https://github.com/zahidkhawaja/rusty) - AI-powered CLI tool to help you remember bash commands. \[*MIT License*\] (⭐️330)
   - [zama-ai/tfhe-rs](https://github.com/zama-ai/tfhe-rs) - TFHE-rs: A Pure Rust implementation of the TFHE Scheme for Boolean and Integer Arithmetics Over Encrypted Data. (⭐️1695)
   - [zannabianca1997/types-fuckery](https://github.com/zannabianca1997/types-fuckery) -  \[*MIT License*\] (⭐️32)
-  - [zhuowei/nft_ptr](https://github.com/zhuowei/nft_ptr) - C++ `std::unique_ptr` that represents each object as an NFT on the Ethereum blockchain (⭐️2024)
+  - [zhuowei/nft_ptr](https://github.com/zhuowei/nft_ptr) - C++ `std::unique_ptr` that represents each object as an NFT on the Ethereum blockchain (⭐️2025)
 
 ## Scala
 
@@ -487,7 +487,7 @@ Total starred repositories: `451`
 
   - [binpash/pash](https://github.com/binpash/pash) - PaSh: Light-touch Data-Parallel Shell Processing \[*MIT License*\] (⭐️607)
   - [bugswriter/tuxi](https://github.com/bugswriter/tuxi) - Tuxi is a cli assistant. Get answers of your questions instantly. \[*GNU GPLv3*\] (⭐️1328) *Archived!*
-  - [codota/TabNine](https://github.com/codota/TabNine) - AI Code Completions \[*MIT License*\] (⭐️10750) *Archived!*
+  - [codota/TabNine](https://github.com/codota/TabNine) - AI Code Completions \[*MIT License*\] (⭐️10749) *Archived!*
   - [Frogging-Family/wine-tkg-git](https://github.com/Frogging-Family/wine-tkg-git) - The wine-tkg build systems, to create custom Wine and Proton builds (⭐️1148)
   - [fsquillace/junest](https://github.com/fsquillace/junest) - The lightweight Arch Linux based distro that runs, without root privileges, on top of any other Linux distro. \[*GNU GPLv3*\] (⭐️2235)
   - [ghostlexly/gpu-video-wallpaper](https://github.com/ghostlexly/gpu-video-wallpaper) - Use your GPU for rendering low CPU usage video animated wallpaper. \[*MIT License*\] (⭐️180)
@@ -497,11 +497,11 @@ Total starred repositories: `451`
   - [LinSoftWin/Photoshop-CC2022-Linux](https://github.com/LinSoftWin/Photoshop-CC2022-Linux) - Installer from Photoshop CC 2021 to 2022 on linux with a GUI \[*Modified BSD License*\] (⭐️1172)
   - [MatthiasCoppens/pulseaudio-virtualmic](https://github.com/MatthiasCoppens/pulseaudio-virtualmic) - Use any offline or online media file or stream as a PulseAudio source \[*GNU GPLv3*\] (⭐️172) *Archived!*
   - [MichaelAquilina/zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use) - 📎 ZSH plugin that reminds you to use existing aliases for commands you just typed \[*GNU GPLv3*\] (⭐️1943)
-  - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. \[*MIT License*\] (⭐️191600)
+  - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. \[*MIT License*\] (⭐️191653)
   - [paladini/ghost-on-github-pages](https://github.com/paladini/ghost-on-github-pages) - Write in Ghost. Publish a free blog on GitHub Pages. No paid hosting. Set up in minutes. \[*MIT License*\] (⭐️491)
-  - [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) - A black hole for Internet advertisements (⭐️63025)
-  - [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) - Collections of awesome neovim plugins. \[*Creative Commons Zero v1.0 Universal*\] (⭐️21686)
-  - [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) - A Zsh theme \[*MIT License*\] (⭐️55481)
+  - [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) - A black hole for Internet advertisements (⭐️63046)
+  - [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) - Collections of awesome neovim plugins. \[*Creative Commons Zero v1.0 Universal*\] (⭐️21690)
+  - [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) - A Zsh theme \[*MIT License*\] (⭐️55478)
   - [sdushantha/tmpsms](https://github.com/sdushantha/tmpsms) - A temporary SMS utility right from your terminal written in POSIX sh \[*MIT License*\] (⭐️1087)
   - [sebastiencs/icons-in-terminal](https://github.com/sebastiencs/icons-in-terminal) - Use any fonts in the terminal without replacing or patching  \[*MIT License*\] (⭐️1068)
   - [tymm/zsh-directory-history](https://github.com/tymm/zsh-directory-history) - Giving you a history which is sensitive to the directory you are currently in (⭐️163)
@@ -515,59 +515,59 @@ Total starred repositories: `451`
 
   - [1hanzla100/developer-portfolio](https://github.com/1hanzla100/developer-portfolio) - Software Developer Portfolio Template built with react.js and next.js bootstrap that helps you showcase your work and skills as a software developer. \[*Apache License 2.0*\] (⭐️809) *Archived!*
   - [actions-rs/tarpaulin](https://github.com/actions-rs/tarpaulin) - 📈 GitHub Action for code coverage reporting with tarpaulin  \[*MIT License*\] (⭐️91) *Archived!*
-  - [alangrainger/immich-public-proxy](https://github.com/alangrainger/immich-public-proxy) - Share your Immich photos and albums in a safe way without exposing your Immich instance to the public. \[*GNU AGPLv3*\] (⭐️2545)
+  - [alangrainger/immich-public-proxy](https://github.com/alangrainger/immich-public-proxy) - Share your Immich photos and albums in a safe way without exposing your Immich instance to the public. \[*GNU AGPLv3*\] (⭐️2548)
   - [aleksilassila/reiverr](https://github.com/aleksilassila/reiverr) - Selfhosted Netflix \[*GNU AGPLv3*\] (⭐️2371)
   - [anandbaburajan/samay](https://github.com/anandbaburajan/samay) - Find a time which works for everyone \[*MIT License*\] (⭐️335)
   - [anclavehq/compress.lol](https://github.com/anclavehq/compress.lol) - Compress videos in your browser to fit Discord limitations and more. - An alternative to 8mb.video \[*Apache License 2.0*\] (⭐️318)
-  - [ashemag/human-atlas](https://github.com/ashemag/human-atlas) - Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views. \[*MIT License*\] (⭐️4779)
+  - [ashemag/human-atlas](https://github.com/ashemag/human-atlas) - Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views. \[*MIT License*\] (⭐️4784)
   - [astrofox-io/astrofox](https://github.com/astrofox-io/astrofox) - Astrofox is a motion graphics program that lets you turn audio into stunning visuals. \[*MIT License*\] (⭐️2039)
   - [batnoter/batnoter](https://github.com/batnoter/batnoter) - An open source, markdown-based, self-hosted note taking webapp. \[*MIT License*\] (⭐️2417)
   - [Cveinnt/LetsMarkdown.com](https://github.com/Cveinnt/LetsMarkdown.com) - 👨‍💻👩‍💻 Write Markdown. Together. \[*MIT License*\] (⭐️829)
   - [ekzhang/composing.studio](https://github.com/ekzhang/composing.studio) - Collaborative music composition for everyone. \[*MIT License*\] (⭐️548)
   - [FULU-Foundation/CRW-Extension](https://github.com/FULU-Foundation/CRW-Extension) - Browser extension that shows a popup and notifications when the site, product, or service you're viewing has an article on the Consumer Rights Wiki. \[*MIT License*\] (⭐️973)
-  - [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store. (⭐️12761)
-  - [httpcats/http.cat](https://github.com/httpcats/http.cat) - :cat: HTTP Cats API \[*MIT License*\] (⭐️3777)
-  - [immich-app/immich](https://github.com/immich-app/immich) - High performance self-hosted photo and video management solution. \[*GNU AGPLv3*\] (⭐️123971)
+  - [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store. (⭐️12766)
+  - [httpcats/http.cat](https://github.com/httpcats/http.cat) - :cat: HTTP Cats API \[*MIT License*\] (⭐️3778)
+  - [immich-app/immich](https://github.com/immich-app/immich) - High performance self-hosted photo and video management solution. \[*GNU AGPLv3*\] (⭐️124170)
   - [lucax88x/nvim-awesome](https://github.com/lucax88x/nvim-awesome) - A showcase of nvim plugins \[*MIT License*\] (⭐️58)
-  - [MauriceNino/dashdot](https://github.com/MauriceNino/dashdot) - A simple, modern server dashboard, primarily used by smaller private servers \[*MIT License*\] (⭐️3759)
+  - [MauriceNino/dashdot](https://github.com/MauriceNino/dashdot) - A simple, modern server dashboard, primarily used by smaller private servers \[*MIT License*\] (⭐️3758)
   - [musable/musable](https://github.com/musable/musable) -  (⭐️120)
-  - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) - Interactive roadmaps, guides and other educational content to help developers grow in their careers. (⭐️374541)
-  - [nukeop/nuclear](https://github.com/nukeop/nuclear) - Streaming music player that finds free music for you \[*GNU AGPLv3*\] (⭐️19217)
+  - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) - Interactive roadmaps, guides and other educational content to help developers grow in their careers. (⭐️374592)
+  - [nukeop/nuclear](https://github.com/nukeop/nuclear) - Streaming music player that finds free music for you \[*GNU AGPLv3*\] (⭐️19220)
   - [pomber/stargazer](https://github.com/pomber/stargazer) - Your repo reached a stars milestone? Celebrate with a video of your stargazers! (⭐️1405)
-  - [runtipi/runtipi](https://github.com/runtipi/runtipi) - Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨ \[*GNU GPLv3*\] (⭐️9768)
-  - [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) - 🐸 Rybbit - open-source and privacy-friendly alternative to Google Analytics that is 10x more intuitive. \[*GNU AGPLv3*\] (⭐️13525)
-  - [smolck/uivonim](https://github.com/smolck/uivonim) - Fork of the Veonim Neovim GUI \[*GNU AGPLv3*\] (⭐️651)
-  - [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) - Self-hosted, plugin-based server management. \[*Apache License 2.0*\] (⭐️16331)
+  - [runtipi/runtipi](https://github.com/runtipi/runtipi) - Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨ \[*GNU GPLv3*\] (⭐️9784)
+  - [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) - 🐸 Rybbit - open-source and privacy-friendly alternative to Google Analytics that is 10x more intuitive. \[*GNU AGPLv3*\] (⭐️13527)
+  - [smolck/uivonim](https://github.com/smolck/uivonim) - Fork of the Veonim Neovim GUI \[*GNU AGPLv3*\] (⭐️652)
+  - [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) - Self-hosted, plugin-based server management. \[*Apache License 2.0*\] (⭐️16339)
   - [tuxedocomputers/tuxedo-control-center](https://github.com/tuxedocomputers/tuxedo-control-center) - A tool to help you control performance, energy, fan and comfort settings on TUXEDO laptops. \[*GNU GPLv3*\] (⭐️656)
   - [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) - A tool to generate your GitHub summary card for profile README \[*MIT License*\] (⭐️3723)
-  - [vriteio/andesine](https://github.com/vriteio/andesine) - Versatile content workspace - knowledge base, headless CMS, and documentation platform in one. Self-host or use in the cloud. (⭐️2314)
+  - [vriteio/andesine](https://github.com/vriteio/andesine) - Versatile content workspace - knowledge base, headless CMS, and documentation platform in one. Self-host or use in the cloud. (⭐️2322)
   - [yuzicapp/yuzic](https://github.com/yuzicapp/yuzic) - A cross-platform, free and open source music player for Navidrome & Jellyfin \[*GNU GPLv3*\] (⭐️662)
-  - [ZimengXiong/ExcaliDash](https://github.com/ZimengXiong/ExcaliDash) - Self-hosted Excalidraw workspace and Excalidraw+ alternative with saved drawings, collections, real-time collaboration, and OIDC SSO in Docker Compose. \[*GNU LGPLv3*\] (⭐️1952)
+  - [ZimengXiong/ExcaliDash](https://github.com/ZimengXiong/ExcaliDash) - Self-hosted Excalidraw workspace and Excalidraw+ alternative with saved drawings, collections, real-time collaboration, and OIDC SSO in Docker Compose. \[*GNU LGPLv3*\] (⭐️1956)
 
 ## Unknown
 
   - [alevchuk/vim-clutch](https://github.com/alevchuk/vim-clutch) - A hardware pedal for improved text editing in Vim (⭐️3592)
-  - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers (⭐️349603)
-  - [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) - Anime Girls Holding Programming Books (⭐️22810)
+  - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers (⭐️349917)
+  - [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) - Anime Girls Holding Programming Books (⭐️22811)
   - [CharlotteCross1998/linuwux](https://github.com/CharlotteCross1998/linuwux) - A collection of uwu images of distros. (⭐️604)
   - [git-things-done/template](https://github.com/git-things-done/template) - A flexible, programmable and extensible “Getting Things Done” system built on GitHub Actions, GitHub Issues, GitHub Pages and GitHub Flat Data. (⭐️74)
-  - [Haxxnet/Compose-Examples](https://github.com/Haxxnet/Compose-Examples) - Various Docker Compose examples of selfhosted FOSS and proprietary projects. (⭐️7423)
-  - [ibraheemdev/modern-unix](https://github.com/ibraheemdev/modern-unix) - A collection of modern/faster/saner alternatives to common unix commands. (⭐️33038)
-  - [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) - 😱 Falsehoods Programmers Believe in \[*Creative Commons Zero v1.0 Universal*\] (⭐️27983)
+  - [Haxxnet/Compose-Examples](https://github.com/Haxxnet/Compose-Examples) - Various Docker Compose examples of selfhosted FOSS and proprietary projects. (⭐️7422)
+  - [ibraheemdev/modern-unix](https://github.com/ibraheemdev/modern-unix) - A collection of modern/faster/saner alternatives to common unix commands. (⭐️33039)
+  - [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) - 😱 Falsehoods Programmers Believe in \[*Creative Commons Zero v1.0 Universal*\] (⭐️27984)
   - [kettanaito/naming-cheatsheet](https://github.com/kettanaito/naming-cheatsheet) - Comprehensive language-agnostic guidelines on variables naming. Home of the A/HC/LC pattern. \[*MIT License*\] (⭐️14210)
   - [mcinglis/c-style](https://github.com/mcinglis/c-style) - My favorite C programming practices. (⭐️2148) *Archived!*
   - [mgreiler/code-review-checklist](https://github.com/mgreiler/code-review-checklist) - This code review checklist helps you be a more effective and efficient code reviewer. \[*MIT License*\] (⭐️1094)
-  - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books) - A comprehensive list of books on Software Architecture. (⭐️11468)
+  - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books) - A comprehensive list of books on Software Architecture. (⭐️11469)
   - [michaelb/do-nothing.vim](https://github.com/michaelb/do-nothing.vim) - A vim plugin that does nothing. Because why not \[*MIT License*\] (⭐️121)
   - [mkrl/misbrands](https://github.com/mkrl/misbrands) - The world's most hated IT stickers \[*Creative Commons Zero v1.0 Universal*\] (⭐️9036)
   - [nanotee/nvim-lua-guide](https://github.com/nanotee/nvim-lua-guide) - A guide to using Lua in Neovim (⭐️5898) *Archived!*
   - [nvim-lua/wishlist](https://github.com/nvim-lua/wishlist) - A public catalogue of Lua plugins Neovim users would like to see exist \[*MIT License*\] (⭐️250)
-  - [ploopyco/knob](https://github.com/ploopyco/knob) - An open-source, high-resolution scrolling Knob, powered by QMK. \[*CERN OHL v2 Strongly Reciprocal*\] (⭐️409)
+  - [ploopyco/knob](https://github.com/ploopyco/knob) - An open-source, high-resolution scrolling Knob, powered by QMK. \[*CERN OHL v2 Strongly Reciprocal*\] (⭐️410)
   - [potatoqualitee/eol-dr](https://github.com/potatoqualitee/eol-dr) - 🕊️ A crowd-sourced guide to help techs help their non-tech spouses / partners / parents / kids when we are at the end-of-life (⭐️5334)
-  - [sindresorhus/awesome](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] \[*Creative Commons Zero v1.0 Universal*\] (⭐️558199)
+  - [sindresorhus/awesome](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] \[*Creative Commons Zero v1.0 Universal*\] (⭐️558678)
   - [sketchbuch/review-tuxedo-pulse-15-gen1](https://github.com/sketchbuch/review-tuxedo-pulse-15-gen1) - A review of the Tuxedo Pulse 15 (Gen 1). (⭐️15)
-  - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. \[*MIT License*\] (⭐️268681)
-  - [UgurcanAkkok/AreWeRustYet](https://github.com/UgurcanAkkok/AreWeRustYet) - Awesome list of "Are We *thing* Yet" for Rust \[*Creative Commons Zero v1.0 Universal*\] (⭐️661)
+  - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. \[*MIT License*\] (⭐️268940)
+  - [UgurcanAkkok/AreWeRustYet](https://github.com/UgurcanAkkok/AreWeRustYet) - Awesome list of "Are We *thing* Yet" for Rust \[*Creative Commons Zero v1.0 Universal*\] (⭐️660)
 
 ## Vim Script
 
@@ -579,15 +579,15 @@ Total starred repositories: `451`
   - [glacambre/ileum](https://github.com/glacambre/ileum) - The thing that connects your pipes to your colon \[*MIT License*\] (⭐️11)
   - [Jorenar/vim-MvVis](https://github.com/Jorenar/vim-MvVis) -  \[*MIT License*\] (⭐️36)
   - [jpalardy/vim-slime](https://github.com/jpalardy/vim-slime) - A vim plugin to give you some slime. (Emacs) \[*MIT License*\] (⭐️2068)
-  - [junegunn/vim-plug](https://github.com/junegunn/vim-plug) - :hibiscus: Minimalist Vim Plugin Manager \[*MIT License*\] (⭐️35790)
+  - [junegunn/vim-plug](https://github.com/junegunn/vim-plug) - :hibiscus: Minimalist Vim Plugin Manager \[*MIT License*\] (⭐️35789)
   - [khzaw/vim-conceal](https://github.com/khzaw/vim-conceal) - A vim plugin making use of vim's conceal feature for additional visual eyecandy. (⭐️68)
   - [kitagry/asyncomplete-tabnine.vim](https://github.com/kitagry/asyncomplete-tabnine.vim) - Experimental plugin for asyncomplete.vim and tabnine (⭐️13) *Archived!*
-  - [liuchengxu/vim-which-key](https://github.com/liuchengxu/vim-which-key) - :tulip: Vim plugin that shows keybindings in popup \[*MIT License*\] (⭐️2011)
+  - [liuchengxu/vim-which-key](https://github.com/liuchengxu/vim-which-key) - :tulip: Vim plugin that shows keybindings in popup \[*MIT License*\] (⭐️2013)
   - [metakirby5/codi.vim](https://github.com/metakirby5/codi.vim) - :notebook_with_decorative_cover: The interactive scratchpad for hackers. \[*MIT License*\] (⭐️3053)
-  - [mhinz/vim-startify](https://github.com/mhinz/vim-startify) - :link: The fancy start screen for Vim. \[*MIT License*\] (⭐️5379)
+  - [mhinz/vim-startify](https://github.com/mhinz/vim-startify) - :link: The fancy start screen for Vim. \[*MIT License*\] (⭐️5378)
   - [michaelb/vim-tips](https://github.com/michaelb/vim-tips) - Short plugin to display tips at startup \[*MIT License*\] (⭐️26)
   - [ncm2/float-preview.nvim](https://github.com/ncm2/float-preview.nvim) - Less annoying completion preview window based on neovim's floating window \[*MIT License*\] (⭐️235)
-  - [neovim/neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability (⭐️104509)
+  - [neovim/neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability (⭐️104542)
   - [ojroques/vim-scrollstatus](https://github.com/ojroques/vim-scrollstatus) - A Vim plugin to display a scrollbar in the statusline \[*BSD 2-Clause "Simplified" License*\] (⭐️79)
   - [pechorin/any-jump.vim](https://github.com/pechorin/any-jump.vim) - Jump to any definition and references 👁 IDE madness without overhead 🚀 (⭐️1131)
   - [preservim/nerdtree](https://github.com/preservim/nerdtree) - A tree explorer plugin for vim. \[*Do What The F*ck You Want To Public License*\] (⭐️20089)
@@ -604,5 +604,5 @@ Total starred repositories: `451`
 
 ## Vue
 
-  - [homer-dashboard/homer](https://github.com/homer-dashboard/homer) - A very simple static homepage for your server. \[*Apache License 2.0*\] (⭐️11804)
+  - [homer-dashboard/homer](https://github.com/homer-dashboard/homer) - A very simple static homepage for your server. \[*Apache License 2.0*\] (⭐️11810)
 
